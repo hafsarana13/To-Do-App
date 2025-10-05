@@ -1,0 +1,88 @@
+:root { 
+  --color-1: #FEF3DC; 
+  --color-2: #0effc3;
+  --color-3: #12c59e;
+  --color-4: #098f72;;
+  --color-5: black;
+  font-size: 16px; 
+}
+
+*, 
+*::before,
+*::after {
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: black;
+  margin: 0;
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+  background: var(--color-2);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  text-align: center;
+}
+
+header {
+  color: black;
+  position: relative;
+  top: -21px;
+}
+
+#title {  
+  font-family: "times new roman";
+}
+
+#description {
+  color: var(--color-5);
+}
+
+#label1 {
+  margin: 16px 16px 16px 16px;
+}
+
+#myInput {
+  margin: 16px 16px 16px 16px;
+}
+
+#myButton {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  outline: none;
+  color: black;
+  background-color: var(--color-3);
+  border: none;
+  border-radius: 15px;
+  box-shadow: -10px 10px var(--color-4);
+}
+
+#myButton:hover {
+  background-color: var(--color-1);
+}
+
+#myButton:active {
+  background-color: var(--color-1);
+  box-shadow: -5px 5px var(--color-4);
+  transform: translateY(5px) translateX(-5px);
+}
+.close {
+  margin: 10px 0px 0px 5px;
+}
+ul {
+  list-style-type: none;
+} 
